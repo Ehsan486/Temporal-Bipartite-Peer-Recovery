@@ -1,0 +1,77 @@
+{
+  "output": {
+    "ranges": {
+      "Direct": {
+        "batches": 120,
+        "deferred": 10,
+        "decisions": 113020,
+        "mismatches": 0,
+        "reads": 0,
+        "dates": [
+          13
+        ]
+      },
+      "Selective": {
+        "batches": 120,
+        "deferred": 10,
+        "decisions": 113020,
+        "mismatches": 0,
+        "reads": 0,
+        "dates": [
+          13
+        ]
+      }
+    },
+    "rangesPlusB8": {
+      "Direct": {
+        "batches": 120,
+        "deferred": 0,
+        "decisions": 124490,
+        "mismatches": 0,
+        "reads": 0,
+        "dates": [],
+        "certificate": {
+          "t": 13,
+          "items": 7,
+          "values": {
+            "old": 37,
+            "range": [
+              16,
+              25
+            ],
+            "hidden": 1,
+            "returning": 1,
+            "product": 15,
+            "j": 23
+          },
+          "same": true
+        }
+      },
+      "Selective": {
+        "batches": 120,
+        "deferred": 0,
+        "decisions": 124490,
+        "mismatches": 0,
+        "reads": 0,
+        "dates": [],
+        "certificate": {
+          "t": 13,
+          "items": 7,
+          "values": {
+            "old": 37,
+            "range": [
+              16,
+              25
+            ],
+            "hidden": 1,
+            "returning": 1,
+            "product": 15,
+            "j": 23
+          },
+          "same": true
+        }
+      }
+    }
+  },
+  "requestedCalls": 0
+}

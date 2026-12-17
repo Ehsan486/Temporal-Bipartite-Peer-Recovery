@@ -1,0 +1,126 @@
+{
+  "header": {
+    "smoke": false,
+    "started": "2026-12-17T01:28:18.563Z",
+    "node": "v22.21.1",
+    "kernel": "6.12.31-amd64",
+    "cpu": "AMD EPYC 7513 32-Core Processor",
+    "load": [
+      21.21,
+      8.25,
+      8.38
+    ],
+    "fileHash": "1f69377abb331cd24cfde51fa901bb30fc192ac45a40fe1fafc767f1aefaf97d",
+    "panels": [
+      "myket",
+      "mooc",
+      "math",
+      "tafeng",
+      "retail",
+      "instruments",
+      "last",
+      "movies"
+    ],
+    "modes": [
+      "D1",
+      "DC",
+      "D2",
+      "S2"
+    ],
+    "orders": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ]
+    ],
+    "sources": {
+      "myket": [
+        "erfanloghmani/myket-android-application-market-dataset",
+        "data_int_index/myket.csv",
+        "9c7d236982e107b87ee252b13e4ecec61d7ed562",
+        "1d71af9b12da24e1444a9351153765533c2b65ed",
+        694122
+      ],
+      "tafeng": [
+        "alexeyromanov-hse/time_aware_item_weighting",
+        "notebooks/data/ta_feng.txt",
+        "23aa0b4aa1f92eccdf9144808aae68a7bcf1b9c1",
+        "99362862f82137edb30bf6ed4e46537bfb326f6b",
+        817741
+      ],
+      "mooc": [
+        "techristosP/neo4j-project",
+        "act-mooc/mooc_actions.tsv",
+        "357da3da8cab2fde4d035916febf73055225562a",
+        "4fc24043ba04e675c4b5f4875fadb66440063745",
+        411750
+      ],
+      "math": [
+        "SteveHuntsman/PathHomologyDataAndScripts",
+        "sx-mathoverflow-a2q.txt",
+        "fcd9027ba2a673ff1fecb0d80a858364b1b7e89d",
+        "c0ae4cf558952c08972282d4485982c502ad7019",
+        107581
+      ],
+      "last": [
+        "qcymkxyc/RecSys",
+        "data/lastfm-2k/user_taggedartists-timestamps.dat",
+        "cb313bf92f80d3cd7c7bde39b12ab4319ccf61a8",
+        "d35eea28213896178d1048f73d845c3f423cfbb7",
+        186480
+      ],
+      "movies": [
+        "XiuzeZhou/Recommender-Systems",
+        "datasets/ml-100k/u.data",
+        "70e8be7369976a21adb04cf835603a1c5573a0a8",
+        "16ef21ed827cae1a3f71e89e23cffb5a8f44baae",
+        100000
+      ],
+      "instruments": [
+        "laxmimerit/Amazon-Musical-Reviews-Rating-Dataset",
+        "Musical_instruments_reviews.csv",
+        "581a6a8e073f61eec7f3044dc0c6174005917a5f",
+        "6619ccb08c5fee03522c62078e83e9fc1fb684d5",
+        10262
+      ],
+      "retail": [
+        "lakshaykumar20054-debug/Power-BI-Ecommerce-Customer-Analytics",
+        "data/online_retail.csv",
+        "769a9891fe7aa4d2f943fe4f6a9c62976d4d38d8",
+        "b9f99e336690e75bacb5bc9321101bf9d83c4c56",
+        541910
+      ]
+    }
+  },
+  "panels": 96,
+  "interruptions": 12,
+  "timed": 1920,
+  "n": 1553970,
+  "finished": "2026-12-17T01:29:52.029Z",
+  "load": [
+    29.05,
+    15.39,
+    10.98
+  ],
+  "episodeHash": "74ff2ce3aa813f0371e2ad0b2ba41feaafc9969834781ac46ec74871a09dd52e"
+}

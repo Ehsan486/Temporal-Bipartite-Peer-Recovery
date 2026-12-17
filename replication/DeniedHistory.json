@@ -1,0 +1,216 @@
+{
+  "calls": 0,
+  "checks": 248980,
+  "overall": {
+    "n": 124490,
+    "intact": 44857,
+    "constant": 47200,
+    "stale": {
+      "misses": 51106,
+      "repaired": 17477,
+      "spoiled": 11228
+    },
+    "estimate": {
+      "misses": 44829,
+      "repaired": 847,
+      "spoiled": 875
+    }
+  },
+  "later": {
+    "n": 59110,
+    "intact": 21202,
+    "constant": 22230,
+    "stale": {
+      "misses": 23959,
+      "repaired": 7748,
+      "spoiled": 4991
+    },
+    "estimate": {
+      "misses": 21211,
+      "repaired": 389,
+      "spoiled": 380
+    }
+  },
+  "dates": [
+    {
+      "n": 9900,
+      "intact": 3513,
+      "constant": 3710,
+      "stale": {
+        "misses": 3889,
+        "repaired": 1307,
+        "spoiled": 931
+      },
+      "estimate": {
+        "misses": 3510,
+        "repaired": 59,
+        "spoiled": 62
+      }
+    },
+    {
+      "n": 11420,
+      "intact": 3850,
+      "constant": 4020,
+      "stale": {
+        "misses": 4383,
+        "repaired": 1385,
+        "spoiled": 852
+      },
+      "estimate": {
+        "misses": 3869,
+        "repaired": 77,
+        "spoiled": 58
+      }
+    },
+    {
+      "n": 11470,
+      "intact": 4424,
+      "constant": 4620,
+      "stale": {
+        "misses": 4866,
+        "repaired": 1505,
+        "spoiled": 1063
+      },
+      "estimate": {
+        "misses": 4423,
+        "repaired": 52,
+        "spoiled": 53
+      }
+    },
+    {
+      "n": 11420,
+      "intact": 3961,
+      "constant": 4250,
+      "stale": {
+        "misses": 4794,
+        "repaired": 1941,
+        "spoiled": 1108
+      },
+      "estimate": {
+        "misses": 3958,
+        "repaired": 86,
+        "spoiled": 89
+      }
+    },
+    {
+      "n": 10320,
+      "intact": 3896,
+      "constant": 4230,
+      "stale": {
+        "misses": 4517,
+        "repaired": 1797,
+        "spoiled": 1176
+      },
+      "estimate": {
+        "misses": 3879,
+        "repaired": 91,
+        "spoiled": 108
+      }
+    },
+    {
+      "n": 10850,
+      "intact": 4011,
+      "constant": 4140,
+      "stale": {
+        "misses": 4698,
+        "repaired": 1794,
+        "spoiled": 1107
+      },
+      "estimate": {
+        "misses": 3979,
+        "repaired": 93,
+        "spoiled": 125
+      }
+    },
+    {
+      "n": 10530,
+      "intact": 3287,
+      "constant": 3320,
+      "stale": {
+        "misses": 4071,
+        "repaired": 1479,
+        "spoiled": 695
+      },
+      "estimate": {
+        "misses": 3307,
+        "repaired": 81,
+        "spoiled": 61
+      }
+    },
+    {
+      "n": 8900,
+      "intact": 3106,
+      "constant": 3200,
+      "stale": {
+        "misses": 3494,
+        "repaired": 1191,
+        "spoiled": 803
+      },
+      "estimate": {
+        "misses": 3102,
+        "repaired": 35,
+        "spoiled": 39
+      }
+    },
+    {
+      "n": 10300,
+      "intact": 3909,
+      "constant": 3980,
+      "stale": {
+        "misses": 4188,
+        "repaired": 1149,
+        "spoiled": 870
+      },
+      "estimate": {
+        "misses": 3909,
+        "repaired": 42,
+        "spoiled": 42
+      }
+    },
+    {
+      "n": 10320,
+      "intact": 3822,
+      "constant": 4090,
+      "stale": {
+        "misses": 4244,
+        "repaired": 1258,
+        "spoiled": 836
+      },
+      "estimate": {
+        "misses": 3820,
+        "repaired": 77,
+        "spoiled": 79
+      }
+    },
+    {
+      "n": 9920,
+      "intact": 3540,
+      "constant": 3790,
+      "stale": {
+        "misses": 4005,
+        "repaired": 1335,
+        "spoiled": 870
+      },
+      "estimate": {
+        "misses": 3555,
+        "repaired": 85,
+        "spoiled": 70
+      }
+    },
+    {
+      "n": 9140,
+      "intact": 3538,
+      "constant": 3850,
+      "stale": {
+        "misses": 3957,
+        "repaired": 1336,
+        "spoiled": 917
+      },
+      "estimate": {
+        "misses": 3518,
+        "repaired": 69,
+        "spoiled": 89
+      }
+    }
+  ]
+}

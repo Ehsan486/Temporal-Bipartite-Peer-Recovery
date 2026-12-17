@@ -1,0 +1,97 @@
+{
+  "small": [
+    {
+      "h": 1,
+      "D": 3,
+      "N": 6,
+      "histories": 2724,
+      "augmented": 10209,
+      "groups": 552,
+      "profiles": 738,
+      "unique": 384,
+      "max": 3
+    },
+    {
+      "h": 2,
+      "D": 3,
+      "N": 6,
+      "histories": 85779,
+      "augmented": 327764,
+      "groups": 3516,
+      "profiles": 7372,
+      "unique": 1760,
+      "max": 15
+    },
+    {
+      "h": 3,
+      "D": 2,
+      "N": 6,
+      "histories": 111111,
+      "augmented": 329335,
+      "groups": 4611,
+      "profiles": 12366,
+      "unique": 2211,
+      "max": 20
+    },
+    {
+      "h": 4,
+      "D": 2,
+      "N": 5,
+      "histories": 92344,
+      "augmented": 272256,
+      "groups": 5220,
+      "profiles": 16155,
+      "unique": 2655,
+      "max": 26
+    },
+    {
+      "h": 5,
+      "D": 2,
+      "N": 4,
+      "histories": 32000,
+      "augmented": 93250,
+      "groups": 4115,
+      "profiles": 12585,
+      "unique": 2430,
+      "max": 20
+    }
+  ],
+  "totals": {
+    "histories": 323958,
+    "augmented": 1032814,
+    "groups": 18014,
+    "profiles": 49216,
+    "unique": 9440
+  },
+  "collisions": {
+    "H": 84,
+    "positive": 24,
+    "excluded": 7116,
+    "pairs": 14232
+  },
+  "rounding": {
+    "degreeLimit": 97,
+    "histograms": 161699,
+    "smallest": 0.00002152713788028393,
+    "maxErr": 2.886579864025407e-15,
+    "collision": 0,
+    "minGap": 0.00002152713787839655,
+    "worst": {
+      "d": 97,
+      "a": {
+        "x": 88,
+        "y": 8,
+        "exact": 0.7194417546249492,
+        "low": 0.7194417546249489,
+        "high": 0.7194417546249501
+      },
+      "b": {
+        "x": 4,
+        "y": 61,
+        "exact": 0.7194632817628295,
+        "low": 0.7194632817628288,
+        "high": 0.7194632817628291
+      }
+    }
+  }
+}
